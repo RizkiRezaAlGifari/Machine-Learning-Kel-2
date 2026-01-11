@@ -1,0 +1,76 @@
+.stApp {
+    background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), 
+    url("https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header[data-testid="stHeader"] {
+    background-color: rgba(0,0,0,0) !important;
+    border-bottom: none !important;
+}
+
+header[data-testid="stHeader"] svg {
+    fill: #1e3d59 !important; 
+}
+
+[data-testid="stVerticalBlock"] > div:has(div.stNumberInput) {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.stAlert {
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+[data-testid="stSidebar"] {
+    background-color: rgba(30, 61, 89, 0.95);
+}
+
+[data-testid="stSidebar"] .stText, 
+[data-testid="stSidebar"] p, 
+[data-testid="stSidebar"] h1, 
+[data-testid="stSidebar"] h2, 
+[data-testid="stSidebar"] h3, 
+[data-testid="stSidebar"] li, 
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label {
+    color: white !important;
+}
+
+[data-testid="stSidebarCollapseButton"] svg {
+    fill: white !important;
+    color: white !important;
+}
+
+h1, h2, h3 {
+    color: #1e3d59;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+}
+
+.stButton>button {
+    background-color: #1e3d59;
+    color: white;
+    border-radius: 12px;
+    height: 3em;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.stButton>button:hover {
+    background-color: #4031c9;
+    border: none;
+    color: white;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
